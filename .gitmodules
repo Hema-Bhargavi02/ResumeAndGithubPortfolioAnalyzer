@@ -1,4 +1,4 @@
-﻿[submodule "ResumeAnalyzer"]
+[submodule "ResumeAnalyzer"]
 	path = ResumeAnalyzer
 	url = https://github.com/Hema-Bhargavi02/ResumeAnalyzer.git
 [submodule "JavaResumeParsar"]
